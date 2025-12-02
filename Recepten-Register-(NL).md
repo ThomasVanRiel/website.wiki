@@ -1,6 +1,10 @@
 # Brusselse Wafels
-```javascript
+```
 ---
+Title: Brusselse wafels
+Author: Thomas
+Date: 2025
+Comment: Gebaseerd op Jeroen Meus
 Ingredients: Ingrediënten
 Instructions: Instructies
 ---
