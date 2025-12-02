@@ -1,5 +1,12 @@
 ## Flemish Stew
-```javascript
+```
+---
+Title: Flemish Stew
+Author: Thomas
+Date: 2025
+Comment: Based on Jeroen Meus
+---
+
 Subprocess Grill {
     Add meat {1 kg}
     Grill (in butter) in Braising pan
@@ -31,7 +38,14 @@ Add Vinegar
 Serve
 ```
 ## Brusselse Wafels
-```javascript
+```
+---
+Title: Brussels wafels
+Author: Thomas
+Date: 2025
+Comment: Based on Jeroen Meus
+---
+
 Subprocess A {
     Add egg {1}
     Separate
