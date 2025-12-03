@@ -42,6 +42,7 @@ Meng (voorzichtig) in Mengkom 1
 Bak
 Smakelijk!
 ```
+<img width="875" height="1044" alt="brusselse-wafels_flowchart" src="https://github.com/user-attachments/assets/ebc27707-36bd-4d8f-b945-d2e59dfb7aa6" />
 
 # Pasta Puttanesca
 ```
@@ -78,6 +79,8 @@ Add Water from Pasta
 Kook (tot pasta klaar) in Diepe Pan
 Smakelijk!
 ```
+<img width="875" height="1044" alt="pasta-puttanesca_flowchart" src="https://github.com/user-attachments/assets/1ded3be1-0e02-4fa8-8470-85cb55423a43" />
+
 
 # Griekse Kip
 ```
@@ -120,3 +123,4 @@ Oven (180 °C, 1 uur) in Grote Kookpot
 Add Rijst from Rijst
 Smakelijk!
 ```
+<img width="875" height="1044" alt="griekse-kip_flowchart(1)" src="https://github.com/user-attachments/assets/9eb32603-3a7c-4126-8723-205701f1c5b2" />
