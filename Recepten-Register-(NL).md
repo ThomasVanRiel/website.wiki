@@ -78,3 +78,45 @@ Add Water from Pasta
 Kook (tot pasta klaar) in Diepe Pan
 Smakelijk!
 ```
+
+# Griekse Kip
+```
+---
+Title: Griekse Kip
+Author: Thomas
+Date: 2025
+Comment: Familierecept gebaseerd op een kookboek met 'griekse' recepten.
+---
+
+Subprocess Rijst {
+    Add Water
+    Add Rijst
+    Kook in Kookpot
+    Out Rijst
+}
+
+Subprocess Kip {
+    Add Kip
+    Bak in Braadpan
+    Out .
+}
+
+Add Ui {1}
+Add Look {2 tenen}
+Add Olijfolie
+Fruit in Grote Kookpot
+Add Selder {1}
+Add Wortel {5}
+Add Zout {0.5 tl.}
+Add Wijn
+Add Peper
+Stoof in Grote Kookpot
+Add Water
+Add Kippenbouillon
+Add . from Kip
+Add Basilicum
+Kook in Grote Kookpot
+Oven (180 °C, 1 uur) in Grote Kookpot
+Add Rijst from Rijst
+Smakelijk!
+```
