@@ -1,0 +1,1 @@
+Copy-paste the recipes in the [Flowchart Generator](https://thomasvanriel.com/blog/10-recipe-to-flowchart/) and reorganize the nodes to generate a personalized and readable recipe.
