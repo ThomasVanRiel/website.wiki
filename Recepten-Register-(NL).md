@@ -40,5 +40,41 @@ Meng in Mengkom 1
 Add . from B
 Meng (voorzichtig) in Mengkom 1
 Bak
-Smakelijk
+Smakelijk!
+```
+
+# Pasta Puttanesca
+```
+---
+Title: Pasta Puttanesca
+Author: Thomas
+Date: 2025
+Ingredients: Ingrediënten
+Instructions: Instructies
+---
+Subprocess Pasta {
+Add Water (net genoeg)
+Add Pasta (naar keuze) {1 pak}
+Kook (tot al dente) in Kookpot
+Out Pasta
+Out Water
+}
+
+Add Ansjovis {0.5 potje}
+Add Look {3 tenen}
+Add Rode Peper {1}
+Add Olijfolie
+Fruit in Diepe Pan
+Add Olijf {1 blik}
+Add Kappertjes {1 potje}
+Bak in Diepe Pan
+Add Tomatenconc. {1 blik}
+Add Balsamicoazijn
+Bak (zachtjes) in Diepe Pan
+Add Tomaten {2 blik}
+Kook in Diepe Pan
+Add Pasta from Pasta
+Add Water from Pasta
+Kook (tot pasta klaar) in Diepe Pan
+Smakelijk!
 ```
