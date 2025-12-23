@@ -124,3 +124,26 @@ Add Rijst from Rijst
 Smakelijk!
 ```
 <img width="875" height="1044" alt="griekse-kip_flowchart(1)" src="https://github.com/user-attachments/assets/9eb32603-3a7c-4126-8723-205701f1c5b2" />
+
+
+# Pannenkoeken
+```
+---
+Title: Moekes pannenkoeken recept
+Ingredients: Ingrediënten
+Instructions: Instructies
+---
+
+Add Bloem {200 g}
+Add Eieren {2}
+Meng in Mengkom
+Add Melk {600 ml}
+Add Olijfolie {1 eetlepel}
+Add Zout {een snuifje}
+Meng in Mengkom
+Add Boter
+Bak in Pan
+Smakelijk
+```
+
+<img width="700" height="835" alt="moekes-pannenkoeken-recept_flowchart" src="https://github.com/user-attachments/assets/a03db9ee-11c5-40d7-b0d3-64f1e18e9b61" />
